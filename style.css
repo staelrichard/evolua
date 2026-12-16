@@ -14,3 +14,5 @@ body{min-height:100vh}body.dark{--accent:#3b7051;--shadow:0 3px 12px #0002;backg
 @media(prefers-reduced-motion:reduce){button{transition:none}}
 @media print{#printArea{box-shadow:none!important}}
 @media(min-width:601px) and (max-width:760px){nav{flex-wrap:wrap}nav button{flex:0 0 auto}}
+
+.bible-picker{border:1px solid currentColor;border-color:rgba(100,130,110,.3);border-radius:14px;padding:14px;margin:16px 0}.bible-picker h3{margin-top:0}.bible-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.bible-grid label{min-width:0}.bible-grid input,.bible-grid select{min-width:0;width:100%}.bible-picker a{color:inherit;text-decoration:underline}.bible-credit{font-size:.8rem;white-space:pre-wrap}@media(max-width:420px){.bible-grid{grid-template-columns:1fr 1fr}.bible-grid label:first-child{grid-column:1/-1}}
