@@ -1,7 +1,7 @@
-// EVOLUA 1.5.0: cache e push estritamente no escopo deste aplicativo.
-const C='evolua-static-v150';
+// EVOLUA 1.5.1: cache e push estritamente no escopo deste aplicativo.
+const C='evolua-static-v151';
 const BASE=new URL(self.registration.scope);
-const FILES=['./','./index.html','./style.css?v=1.5.0','./app.js?v=1.5.0','./finance.js?v=1.5.0','./finance-core.js?v=1.5.0','./config.js','./push-config.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const FILES=['./','./index.html','./style.css?v=1.5.1','./app.js?v=1.5.1','./finance.js?v=1.5.1','./finance-core.js?v=1.5.1','./config.js','./push-config.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const allowed=new Set(FILES.map(f=>new URL(f,BASE).href));
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(C);await c.addAll(FILES.map(f=>new Request(new URL(f,BASE),{cache:'reload'})));await self.skipWaiting();})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k!==C&&/^evolua-static-v\d+$/.test(k))await caches.delete(k);await self.clients.claim();})()));
