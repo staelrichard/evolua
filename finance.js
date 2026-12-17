@@ -1,4 +1,4 @@
-import {brl,cash,monthAdd,dueDate,fifth,basePlan,get,records,planFor,summarize,fixed,installment,diffMonth,debtGroup,debtSchedule,debtInstallment,lineRemaining} from './finance-core.js?v=1.5.1';
+import {brl,cash,monthAdd,dueDate,fifth,basePlan,get,records,planFor,summarize,fixed,installment,diffMonth,debtGroup,debtSchedule,debtInstallment,lineRemaining} from './finance-core.js?v=1.5.2';
 let env, rows=[], mercadoTemplate=[], active=false, busy=false, loaded=false, section='Resumo', month='', error='', currentUser='';
 const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id),dateLabel=d=>d?d.split('-').reverse().join('/'):'Sem vencimento';
