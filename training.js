@@ -1,4 +1,4 @@
-// EVOLUA 1.5.2 — fichas e agenda, persistidas somente no backend autenticado.
+// EVOLUA 1.5.3 — fichas e agenda, persistidas somente no backend autenticado.
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id),uid=()=>crypto.randomUUID();
 const dayNames=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
